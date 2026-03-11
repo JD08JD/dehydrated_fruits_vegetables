@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Dehydrated Delights</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Playfair Display and Lato -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Dehydrated Delights</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero contact-hero">
+            <div class="hero-background" style="background-image: url('https://via.placeholder.com/1920x1080?text=Contact+Us+Natural');"></div>
+            <div class="hero-content">
+                <h1>Connect with Dehydrated Delights</h1>
+                <p>We're here to assist you. Reach out to our dedicated team.</p>
+            </div>
+        </section>
+
+        <section class="contact-form-section fade-in">
+            <div class="container">
+                <h2 class="section-title">Send Us a Message</h2>
+                <form class="contact-form">
+                    <div class="contact-form-grid">
+                        <div class="form-group">
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="subject">Subject:</label>
+                            <input type="text" id="subject" name="subject" placeholder="Subject of your message">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Message:</label>
+                            <textarea id="message" name="message" rows="7" placeholder="Your message here..." required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="contact-info fade-in">
+            <div class="container">
+                <h2 class="section-title">Our Details</h2>
+                <p><strong>Email:</strong> connect@dehydrateddelights.com</p>
+                <p><strong>Phone:</strong> +1 (888) 555-DELIGHT</p>
+                <p><strong>Address:</strong> 789 Organic Lane, Verdant Hills, CA 90210, USA</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dehydrated Delights. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
