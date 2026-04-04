@@ -684,8 +684,9 @@ footer {
 .contact-form-grid {
     display: grid;
     grid-template-columns: 1fr 1fr; /* Two columns by default */
+    grid-auto-rows: minmax(min-content, auto); /* Ensure rows adjust to content */
     gap: 25px; /* Spacing between form fields */
-    margin-bottom: 30px;
+    margin-bottom: 40px; /* Increased spacing before button */
 }
 
 .contact-form-grid .full-width {
@@ -706,7 +707,9 @@ footer {
 
 .form-group input[type="text"],
 .form-group input[type="email"],
-.form-group textarea {
+.form-group textarea,
+.form-group input[type="tel"], /* Added for consistency */
+.form-group input[type="number"] { /* Added for consistency */
     width: 100%;
     padding: 12px 15px;
     border: 1px solid #ddd;
@@ -720,7 +723,9 @@ footer {
 
 .form-group input[type="text"]:focus,
 .form-group input[type="email"]:focus,
-.form-group textarea:focus {
+.form-group textarea:focus,
+.form-group input[type="tel"]:focus,
+.form-group input[type="number"]:focus {
     border-color: var(--color-primary); /* Highlight border on focus */
     box-shadow: 0 0 0 3px rgba(107, 125, 63, 0.2); /* Subtle glow */
     outline: none; /* Remove default outline */
@@ -732,6 +737,50 @@ footer {
     min-height: 120px;
 }
 
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; /* Space between checkboxes */
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 5px;
+    transform: scale(1.1); /* Slightly larger checkboxes */
+}
+
+.checkbox-group label {
+    font-weight: normal; /* Labels within checkbox group don't need to be bold */
+    color: var(--color-text-dark);
+    font-size: 1rem;
+    margin-bottom: 0; /* Override form-group label margin */
+    display: inline-block; /* Allow labels to sit next to checkboxes */
+}
+
+/* Styling for the custom packing size input and other textarea */
+input#packing-custom,
+textarea#packing-other-details {
+    margin-top: 10px; /* Space above the custom input field */
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: var(--font-sans-serif);
+    font-size: 1rem;
+    color: var(--color-text-dark);
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input#packing-custom:focus,
+textarea#packing-other-details:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(107, 125, 63, 0.2);
+    outline: none;
+    background-color: #ffffff;
+}
+
 .contact-form .cta-button {
     display: block; /* Make button full width of form */
     width: auto; /* Adjust width */
@@ -739,6 +788,28 @@ footer {
     padding: 15px 40px;
     font-size: 1.1rem;
     letter-spacing: 0.5px;
+}
+
+/* Utility class to hide elements */
+.hidden {
+    display: none !important;
+}
+
+/* Contact Info Section */
+.contact-info {
+    text-align: center;
+    padding: 60px 0;
+    background-color: var(--color-background-section);
+}
+
+.contact-info p {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    color: var(--color-text-dark);
+}
+
+.contact-info strong {
+    color: var(--color-primary);
 }
 
 /* Contact Info Section */

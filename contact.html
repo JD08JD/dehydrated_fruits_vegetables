@@ -41,8 +41,8 @@
                 <form class="contact-form">
                     <div class="contact-form-grid">
                         <div class="form-group">
-                            <label for="name">Name:</label>
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <label for="name">Company Name/Name:</label>
+                            <input type="text" id="name" name="name" placeholder="Your Company/Name" required>
                         </div>
                         <div class="form-group">
                             <label for="email">Email:</label>
@@ -52,9 +52,32 @@
                             <label for="subject">Subject:</label>
                             <input type="text" id="subject" name="subject" placeholder="Subject of your message">
                         </div>
+                        <div class="form-group">
+                            <label for="contact-number">Contact Number:</label>
+                            <input type="tel" id="contact-number" name="contact-number" placeholder="Your Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <label for="interested-product">Interested Product:</label>
+                            <input type="text" id="interested-product" name="interested-product" placeholder="e.g., Dehydrated Mango">
+                        </div>
+                        <div class="form-group">
+                            <label for="quantity">Quantity (in Kg):</label>
+                            <input type="number" id="quantity" name="quantity" min="1" placeholder="e.g., 10">
+                        </div>
                         <div class="form-group full-width">
-                            <label for="message">Message:</label>
-                            <textarea id="message" name="message" rows="7" placeholder="Your message here..." required></textarea>
+                            <label>Packing Size:</label>
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="packing-100gm" name="packing-size" value="100gm">
+                                <label for="packing-100gm">100gm</label>
+                                <input type="checkbox" id="packing-200gm" name="packing-size" value="200gm">
+                                <label for="packing-200gm">200gm</label>
+                                <input type="checkbox" id="packing-500gm" name="packing-size" value="500gm">
+                                <label for="packing-500gm">500gm</label>
+                                <input type="checkbox" id="packing-other" name="packing-size" value="other">
+                                <label for="packing-other">Other</label>
+                            </div>
+                            <input type="text" id="packing-custom" name="packing-custom" placeholder="As per customer requirement">
+                            <textarea id="packing-other-details" name="packing-other-details" rows="3" placeholder="Please specify your other packing requirement" class="hidden"></textarea>
                         </div>
                     </div>
                     <button type="submit" class="cta-button">Send Message</button>
